@@ -1,0 +1,181 @@
+{
+  "taskGroups": [
+    {
+      "id": "1",
+      "name": "Frontend Development"
+    },
+    {
+      "id": "2",
+      "name": "Backend Development"
+    },
+    {
+      "id": "3",
+      "name": "Testing"
+    },
+    {
+      "id": "c761",
+      "name": "WERTYUIOP"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "name": "Company Website Redesign",
+      "status": "in-progress",
+      "groupTaskIds": [
+        "1",
+        "2"
+      ],
+      "groupTasks": [
+        {
+          "id": "1",
+          "name": "Frontend Development"
+        },
+        {
+          "id": "2",
+          "name": "Backend Development"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Mobile App Launch",
+      "status": "completed",
+      "groupTaskIds": [
+        "1",
+        "3"
+      ],
+      "groupTasks": [
+        {
+          "id": "1",
+          "name": "Frontend Development"
+        },
+        {
+          "id": "3",
+          "name": "Testing"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Internal Tools Migration",
+      "status": "on-hold",
+      "groupTaskIds": [
+        "2"
+      ],
+      "groupTasks": [
+        {
+          "id": "2",
+          "name": "Backend Development"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Car Sales App MVP",
+      "status": "in-progress",
+      "groupTaskIds": [
+        "d262"
+      ],
+      "groupTasks": [
+        {
+          "id": "d262",
+          "name": "App about carsales"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "Marketing Site",
+      "status": "completed",
+      "groupTaskIds": [
+        "1"
+      ],
+      "groupTasks": [
+        {
+          "id": "1",
+          "name": "Frontend Development"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Design dashboard UI",
+      "description": "Create wireframes and mockups for the dashboard",
+      "status": "in-progress",
+      "groupId": "1",
+      "group": {
+        "id": "1",
+        "name": "Frontend Development"
+      }
+    },
+    {
+      "id": "2",
+      "title": "Implement React components",
+      "description": "Build reusable components for the application",
+      "status": "completed",
+      "groupId": "1",
+      "group": {
+        "id": "1",
+        "name": "Frontend Development"
+      }
+    },
+    {
+      "id": "3",
+      "title": "Setup API endpoints",
+      "description": "Create REST API endpoints for tasks and groups",
+      "status": "in-progress",
+      "groupId": "2",
+      "group": {
+        "id": "2",
+        "name": "Backend Development"
+      }
+    },
+    {
+      "id": "4",
+      "title": "Write tests",
+      "description": "Add test coverage for critical functions",
+      "status": "completed",
+      "groupId": "3",
+      "group": {
+        "id": "3",
+        "name": "Testing"
+      }
+    },
+    {
+      "id": "8388",
+      "title": "Test de lucrare",
+      "description": "uytrestdyfgkjhlgkhjgch",
+      "status": "in-progress",
+      "groupId": "3",
+      "group": {
+        "id": "3",
+        "name": "Testing"
+      }
+    },
+    {
+      "id": "d8ac",
+      "title": "QQQQQ",
+      "description": "QQQQQQ",
+      "status": "in-progress",
+      "groupId": "3",
+      "group": {
+        "id": "3",
+        "name": "Testing"
+      }
+    },
+    {
+      "id": "8c92",
+      "title": "QWERTYUIOP",
+      "description": "123456789987654321234567890",
+      "status": "in-progress",
+      "groupId": "c761",
+      "group": {
+        "id": "c761",
+        "name": "WERTYUIOP"
+      }
+    }
+  ]
+}
